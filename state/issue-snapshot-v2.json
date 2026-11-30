@@ -1,28 +1,28 @@
 {
   "ADM-286": {
     "id": "5f378315-f3c2-4174-bf9f-10905d638d6d",
-    "status": "todo",
-    "assignee_id": "02c8a8d1-cd10-4739-a17a-9fefbec5cbfa",
-    "assignee_type": "member",
-    "updated_at": "2026-11-27T16:06:13+08:00",
+    "status": "in_progress",
+    "assignee_id": "41eee17b-bcb6-44a1-a091-6dc4b000aaed",
+    "assignee_type": "expert",
+    "updated_at": "2026-11-30T14:46:02+08:00",
     "title": "[Crutch] Media_By Month List 按报表月过滤点位",
     "parent_issue_id": null
   },
   "ADM-285": {
     "id": "d144ffa2-b533-47de-8be0-110b1ec89bda",
-    "status": "todo",
+    "status": "in_progress",
     "assignee_id": "36b65f85-19d2-43db-a44f-7059bb68a8be",
     "assignee_type": "expert",
-    "updated_at": "2026-11-27T16:51:23+08:00",
+    "updated_at": "2026-11-30T10:46:49+08:00",
     "title": "[TVM] 多维 API 固定模板任务提交校验与网站对齐",
     "parent_issue_id": null
   },
   "ADM-284": {
     "id": "c5375a7e-67d0-4675-b3dd-9c9c86667d22",
-    "status": "todo",
+    "status": "in_progress",
     "assignee_id": "cc18d7a4-873f-4291-b215-2ba584387ff9",
     "assignee_type": "member",
-    "updated_at": "2026-11-25T16:23:43+08:00",
+    "updated_at": "2026-11-30T16:37:34+08:00",
     "title": "[ADM] 计算机型报告md字段匹配babel机型表改为模糊匹配",
     "parent_issue_id": null
   },
@@ -64,10 +64,10 @@
   },
   "ADM-279": {
     "id": "f33e781d-902c-4daa-93c6-90440a32d43b",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "37f8ed8c-7925-4e01-8fce-25283fa67d64",
     "assignee_type": "member",
-    "updated_at": "2026-11-24T11:41:39+08:00",
+    "updated_at": "2026-11-30T18:17:32+08:00",
     "title": "快手11月1-3日数据M+特殊适配-ADM",
     "parent_issue_id": null
   },
@@ -1018,10 +1018,10 @@
   },
   "ADM-169": {
     "id": "b1b012ae-28a0-4bd9-9caf-6b50466ffaf2",
-    "status": "todo",
+    "status": "in_progress",
     "assignee_id": "cc18d7a4-873f-4291-b215-2ba584387ff9",
     "assignee_type": "member",
-    "updated_at": "2026-10-19T14:44:49+08:00",
+    "updated_at": "2026-11-30T16:38:30+08:00",
     "title": "[ADM] 2026年PMO Panel常规年度更新（Universe更新/权重刷新/活跃样本替换）",
     "parent_issue_id": null
   },
@@ -1180,10 +1180,10 @@
   },
   "ADM-153": {
     "id": "a9b8cab5-71b0-4aa0-89c4-02491275925d",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "37f8ed8c-7925-4e01-8fce-25283fa67d64",
     "assignee_type": "member",
-    "updated_at": "2026-10-14T17:13:20+08:00",
+    "updated_at": "2026-11-30T18:18:22+08:00",
     "title": "[ADM] ETL UA解析：鸿蒙UA被Linux层压成PC端，需「Linux层加鸿蒙例外 + 鸿蒙层按DeviceType排除PC」",
     "parent_issue_id": null
   },
