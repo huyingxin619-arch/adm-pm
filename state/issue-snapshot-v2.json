@@ -17,6 +17,15 @@
     "title": "[TVM] 多维 API 固定模板任务提交校验与网站对齐",
     "parent_issue_id": null
   },
+  "ADM-287": {
+    "id": "5c793096-ffbe-4b50-9d44-6abe2432ff6d",
+    "status": "todo",
+    "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
+    "assignee_type": "member",
+    "updated_at": "2026-12-01T14:24:15+08:00",
+    "title": "[TVM] PMO任务json参数新增pmPanel字段",
+    "parent_issue_id": null
+  },
   "ADM-284": {
     "id": "c5375a7e-67d0-4675-b3dd-9c9c86667d22",
     "status": "in_progress",
@@ -343,10 +352,10 @@
   },
   "ADM-246": {
     "id": "c984e162-68c1-4669-81dd-4ae230393b24",
-    "status": "todo",
+    "status": "cancelled",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-11-05T18:27:56+08:00",
+    "updated_at": "2026-12-01T14:19:07+08:00",
     "title": "[ADM] 多维钻取数据下载文件异常（任务ID 4462608）",
     "parent_issue_id": null
   },
@@ -388,10 +397,10 @@
   },
   "ADM-242": {
     "id": "4ab43eec-a874-4152-a13b-638d98ee0be6",
-    "status": "in_progress",
-    "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
+    "status": "done",
+    "assignee_id": "7bcc9ad4-8021-40fd-b96c-eca131504106",
     "assignee_type": "member",
-    "updated_at": "2026-11-09T09:48:26+08:00",
+    "updated_at": "2026-12-01T14:28:36+08:00",
     "title": "[ADM] OTV-SIVT-KA设备ID无效规则豁免redid",
     "parent_issue_id": null
   },
