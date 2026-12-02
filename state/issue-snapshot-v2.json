@@ -8,6 +8,15 @@
     "title": "[Crutch] Media_By Month List 按报表月过滤点位",
     "parent_issue_id": null
   },
+  "ADM-288": {
+    "id": "a79e60fe-126c-4b29-ac7c-769574d0fd2f",
+    "status": "todo",
+    "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
+    "assignee_type": "member",
+    "updated_at": "2026-12-02T15:45:51+08:00",
+    "title": "[ADM] 活动2523905创建时未选广告主，开始前补选是否影响基础数据和SIVT数据",
+    "parent_issue_id": null
+  },
   "ADM-285": {
     "id": "d144ffa2-b533-47de-8be0-110b1ec89bda",
     "status": "in_progress",
