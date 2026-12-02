@@ -190,10 +190,10 @@
   },
   "ADM-266": {
     "id": "4633c9fd-9ee5-40f1-8bee-be43ecd68d26",
-    "status": "in_progress",
+    "status": "done",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-11-16T18:22:58+08:00",
+    "updated_at": "2026-12-02T15:42:38+08:00",
     "title": "多维钻取任务异常滞留队列的识别与恢复",
     "parent_issue_id": null
   },
@@ -361,10 +361,10 @@
   },
   "ADM-245": {
     "id": "3446df1a-aa92-4484-8aad-18d2cbff7e3d",
-    "status": "in_review",
+    "status": "cancelled",
     "assignee_id": "4f356f9a-4875-4028-9af9-24725bd5457c",
     "assignee_type": "expert",
-    "updated_at": "2026-11-05T18:41:32+08:00",
+    "updated_at": "2026-12-02T15:42:54+08:00",
     "title": "【浏览器复现】用两份原模板验证 OTT 布点计算标记（ADM-240）",
     "parent_issue_id": "9466f2f7-8fa4-4c2c-9857-4b9a384e97ad"
   },
