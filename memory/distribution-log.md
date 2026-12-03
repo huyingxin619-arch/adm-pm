@@ -45,7 +45,7 @@
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-288 | [ADM] 活动2523905创建时未选广告主，开始前补选是否影响基础数据和SIVT数据 | 2026-12-02 | 黄春波（member） | todo | 提需人：王心宇；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级high；活动ID=2523905；创建时未选广告主开始前补选，确认是否影响基础数据/SIVT数据等；issue ID: a79e60fe-126c-4b29-ac7c-769574d0fd2f；labels: svc/admonitor+type/investigate+tech/backend；已发卡片通知群聊@王心宇 |
+| ADM-288 | [ADM] 活动2523905创建时未选广告主，开始前补选是否影响基础数据和SIVT数据 | 2026-12-02 | 黄春波（member） | done | 提需人：王心宇；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级high；活动ID=2523905；创建时未选广告主开始前补选，确认是否影响基础数据/SIVT数据等；issue ID: a79e60fe-126c-4b29-ac7c-769574d0fd2f；labels: svc/admonitor+type/investigate+tech/backend；已发卡片通知群聊@王心宇；12/03 10:36 状态变更 todo→done 已闭环，已通知群聊@王心宇 |
 
 ## 2026-12-01
 
