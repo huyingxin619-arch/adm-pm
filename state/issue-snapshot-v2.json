@@ -1,4 +1,22 @@
 {
+  "ADM-291": {
+    "id": "8ec5b7d9-a30b-4c48-8cc7-32d14658ee11",
+    "status": "todo",
+    "assignee_id": "cc18d7a4-873f-4291-b215-2ba584387ff9",
+    "assignee_type": "member",
+    "updated_at": "2026-12-03T16:03:25+08:00",
+    "title": "爱奇艺TVM快照12月提供第一版",
+    "parent_issue_id": "a5235a06-87cf-4138-80a2-1dd876e65647"
+  },
+  "ADM-289": {
+    "id": "b7544e3d-35c7-479e-b38c-77353bb16bb4",
+    "status": "in_progress",
+    "assignee_id": "02c8a8d1-cd10-4739-a17a-9fefbec5cbfa",
+    "assignee_type": "member",
+    "updated_at": "2026-12-03T11:05:29+08:00",
+    "title": "[ADM]多维 任务大疆哔哩哔哩 CAID(MD5) 曝光回传率排查记录",
+    "parent_issue_id": null
+  },
   "ADM-286": {
     "id": "5f378315-f3c2-4174-bf9f-10905d638d6d",
     "status": "in_progress",
@@ -8,12 +26,21 @@
     "title": "[Crutch] Media_By Month List 按报表月过滤点位",
     "parent_issue_id": null
   },
+  "ADM-290": {
+    "id": "d875f1c1-3b5d-4d10-8254-91f7ccdf87db",
+    "status": "todo",
+    "assignee_id": "c8ae294f-2048-437f-aa87-f3dd76565f4e",
+    "assignee_type": "expert",
+    "updated_at": "2026-12-03T15:26:46+08:00",
+    "title": "[ADM] 报告归档结案报告创建失败（小米智屏/20260704-0724）",
+    "parent_issue_id": null
+  },
   "ADM-288": {
     "id": "a79e60fe-126c-4b29-ac7c-769574d0fd2f",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-12-02T15:45:51+08:00",
+    "updated_at": "2026-12-03T10:36:24+08:00",
     "title": "[ADM] 活动2523905创建时未选广告主，开始前补选是否影响基础数据和SIVT数据",
     "parent_issue_id": null
   },
