@@ -1,4 +1,22 @@
 {
+  "ADM-293": {
+    "id": "1a806c8f-e833-45de-b769-cfad0fd94e7d",
+    "status": "todo",
+    "assignee_id": "",
+    "assignee_type": "",
+    "updated_at": "2026-12-04T19:06:59+08:00",
+    "title": "易车IPV6流量返回内网IP问题bug修复",
+    "parent_issue_id": null
+  },
+  "ADM-292": {
+    "id": "402670ea-7005-45d3-af88-39d57a091292",
+    "status": "todo",
+    "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
+    "assignee_type": "member",
+    "updated_at": "2026-12-04T16:31:58+08:00",
+    "title": "**需求草稿｜ADM 字节系媒体列表新增 Douyin-Exposure RTB**",
+    "parent_issue_id": null
+  },
   "ADM-291": {
     "id": "8ec5b7d9-a30b-4c48-8cc7-32d14658ee11",
     "status": "todo",
