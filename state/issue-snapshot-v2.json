@@ -55,10 +55,10 @@
   },
   "ADM-287": {
     "id": "5c793096-ffbe-4b50-9d44-6abe2432ff6d",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-12-01T14:24:15+08:00",
+    "updated_at": "2026-12-04T10:30:59+08:00",
     "title": "[TVM] PMO任务json参数新增pmPanel字段",
     "parent_issue_id": null
   },
