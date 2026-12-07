@@ -1,19 +1,28 @@
 {
   "ADM-293": {
     "id": "1a806c8f-e833-45de-b769-cfad0fd94e7d",
-    "status": "todo",
-    "assignee_id": "",
-    "assignee_type": "",
-    "updated_at": "2026-12-04T19:06:59+08:00",
+    "status": "done",
+    "assignee_id": "70f5039d-b410-4ff3-b692-f86a4d414444",
+    "assignee_type": "member",
+    "updated_at": "2026-12-07T19:10:10+08:00",
     "title": "易车IPV6流量返回内网IP问题bug修复",
+    "parent_issue_id": null
+  },
+  "ADM-294": {
+    "id": "590982c2-c440-457a-86e9-ab1fe836fa55",
+    "status": "in_review",
+    "assignee_id": "b72f5107-6238-4116-99c8-98bca0603a8d",
+    "assignee_type": "expert",
+    "updated_at": "2026-12-07T19:28:06+08:00",
+    "title": "评估：新环境切换的入参校验 shadow 与抽样 100% 待命（仅评估，不改代码）",
     "parent_issue_id": null
   },
   "ADM-292": {
     "id": "402670ea-7005-45d3-af88-39d57a091292",
-    "status": "todo",
+    "status": "in_review",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-12-04T16:31:58+08:00",
+    "updated_at": "2026-12-07T17:03:12+08:00",
     "title": "**需求草稿｜ADM 字节系媒体列表新增 Douyin-Exposure RTB**",
     "parent_issue_id": null
   },
@@ -46,10 +55,10 @@
   },
   "ADM-290": {
     "id": "d875f1c1-3b5d-4d10-8254-91f7ccdf87db",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "c8ae294f-2048-437f-aa87-f3dd76565f4e",
     "assignee_type": "expert",
-    "updated_at": "2026-12-03T15:26:46+08:00",
+    "updated_at": "2026-12-07T17:03:30+08:00",
     "title": "[ADM] 报告归档结案报告创建失败（小米智屏/20260704-0724）",
     "parent_issue_id": null
   },
