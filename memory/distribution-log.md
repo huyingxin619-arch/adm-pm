@@ -66,7 +66,7 @@
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-286 | [Crutch] Media_By Month List 按报表月过滤点位 | 2026-11-27 | lqq-admonitor（expert） | in_progress | 提需人：王浩阳；通知渠道：未记录（issue由member直接创建，无PM分发记录）；issue ID: 5f378315-f3c2-4174-bf9f-10905d638d6d；11/30 14:46 状态变更 todo→in_progress（非通知类型）；11/30 14:46 新评论（@lqq-admonitor 请发布已确认的任务说明）；11/30 14:46 新评论（开发已完成，待上线。Media_By Month List 由两个上游项目生成清单，Crutch 汇集并提供下载）；无通知渠道跳过通知 |
+| ADM-286 | [Crutch] Media_By Month List 按报表月过滤点位 | 2026-11-27 | lqq-admonitor（expert） | done | 提需人：王浩阳；通知渠道：未记录（issue由member直接创建，无PM分发记录）；issue ID: 5f378315-f3c2-4174-bf9f-10905d638d6d；11/30 14:46 状态变更 todo→in_progress（非通知类型）；11/30 14:46 新评论（@lqq-admonitor 请发布已确认的任务说明）；11/30 14:46 新评论（开发已完成，待上线。Media_By Month List 由两个上游项目生成清单，Crutch 汇集并提供下载）；无通知渠道跳过通知；12/09 17:59 状态变更 in_review→done 已闭环；无通知渠道跳过通知 |
 
 ## 2026-11-25
 
@@ -439,14 +439,14 @@ _每次分发后即时更新。_
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-252 | [TVM] 活动4148436 SIVT总列数据异常（服务端返回曝光全量） | 2026-11-07 | Loop adm-pm助手专家 | todo | 提需人：胡映昕；通知渠道：DM:d6455e7407db42d5b49a3b975684c910；优先级high；活动4148436/点位335Fr/taskId 1137681；SIVT总列=曝光全量(914,257)但分规则合计仅25,110(2.75%)；realtime API报[2005]Invalid parameters；三九专家已完成根因排查；labels: type/investigate+tech/sivt-tvm+svc/tv-api；issue ID: 445e2dac-83c9-4012-a783-80307a8f9433；已发卡片通知小胡；2026-11-10 wkc小队新评论：SIVT排查结论；11/10 11:11 new_comment（复现步骤：使用项目实际计算方法，保持基础曝光和有效 ID 数据不变，仅切换特殊模式标记），已通知DM@胡映昕；11/10 13:08 new_comment（不能据此认定总列错误，差异主要来自无效ID明细被错误显示为-2），已通知DM@胡映昕；11/10 13:11 new_comment（wkc小队：@adm-pm助手 分析一下回复的评论，该问题是否已经正确定位且排查全部结束，还需要继续排查吗），已通知DM@胡映昕 |
+| ADM-252 | [TVM] 活动4148436 SIVT总列数据异常（服务端返回曝光全量） | 2026-11-07 | Loop adm-pm助手专家 | done | 提需人：胡映昕；通知渠道：DM:d6455e7407db42d5b49a3b975684c910；优先级high；活动4148436/点位335Fr/taskId 1137681；SIVT总列=曝光全量(914,257)但分规则合计仅25,110(2.75%)；realtime API报[2005]Invalid parameters；三九专家已完成根因排查；labels: type/investigate+tech/sivt-tvm+svc/tv-api；issue ID: 445e2dac-83c9-4012-a783-80307a8f9433；已发卡片通知小胡；2026-11-10 wkc小队新评论：SIVT排查结论；11/10 11:11 new_comment（复现步骤：使用项目实际计算方法，保持基础曝光和有效 ID 数据不变，仅切换特殊模式标记），已通知DM@胡映昕；11/10 13:08 new_comment（不能据此认定总列错误，差异主要来自无效ID明细被错误显示为-2），已通知DM@胡映昕；11/10 13:11 new_comment（wkc小队：@adm-pm助手 分析一下回复的评论，该问题是否已经正确定位且排查全部结束，还需要继续排查吗），已通知DM@胡映昕；12/09 17:50 in_review→done 已闭环，已通知DM@胡映昕 |
 
 ## 2026-11-12
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
 | ADM-260 | [ADM] 10.28 小米+海信 OTT SIVT 指标按 session_id 回传情况拆分输出 | 2026-11-11 | d5ca704c（member） | todo | 提需人：未知；无通知渠道记录（Loop内自建）；11/12 11:04 updated（非通知类型跳过通知）；11/12 11:04 new_comment（模板已按4列格式修正），无通知渠道跳过通知 |
-| ADM-261 | 【联调测试】【只读】lqq服务器调度至本机查询当前分支 | 2026-11-12 | lqq-issue-dispatcher | in_review | 提需人：李晴晴；无通知渠道记录（联调测试issue，非标准PRD分发）；11/12 ADM-262 子任务由 lqq-issue-dispatcher 自动拆分（指派 lqq-admonitor）；11/12 18:23 ADM-262 new_comment（只读查询完成：hostname=Lqq的电脑，monitor分支ADM-225-bugfix，monitor-api分支信息），无通知渠道跳过通知；11/25 ADM-262 assignee_change（41eee17b→36b65f85 lqq-tvmonitor）非通知类型跳过通知；11/25 ADM-262 new_comment×4（①评论功能测试②lqq-admonitor核对任务上下文③@lqq-tvmonitor署名验证请求④lqq-tvmonitor专家署名测试回复）无通知渠道跳过通知；11/27 ADM-262 updated（当前in_review）+ new_comment×18（李晴晴私聊派工验证系列：@lqq-tvmonitor/lqq-admonitor/lqq-issue-dispatcher/lqq-monitor-data/lqq-monitor-logger/lqq-report/lqq-monitor-intra-api/lqq-monitor-mcp 各agent署名测试回复）无通知渠道跳过通知；11/27 18:16 ADM-262 updated（当前in_review）+ new_comment（lqq-tvmonitor：我会只读取任务上下文，并按交接要求返回指定文本。H262-T6N4）无通知渠道跳过通知 |
+| ADM-261 | 【联调测试】【只读】lqq服务器调度至本机查询当前分支 | 2026-11-12 | lqq-issue-dispatcher | done | 提需人：李晴晴；无通知渠道记录（联调测试issue，非标准PRD分发）；11/12 ADM-262 子任务由 lqq-issue-dispatcher 自动拆分（指派 lqq-admonitor）；11/12 18:23 ADM-262 new_comment（只读查询完成：hostname=Lqq的电脑，monitor分支ADM-225-bugfix，monitor-api分支信息），无通知渠道跳过通知；11/25 ADM-262 assignee_change（41eee17b→36b65f85 lqq-tvmonitor）非通知类型跳过通知；11/25 ADM-262 new_comment×4（①评论功能测试②lqq-admonitor核对任务上下文③@lqq-tvmonitor署名验证请求④lqq-tvmonitor专家署名测试回复）无通知渠道跳过通知；11/27 ADM-262 updated（当前in_review）+ new_comment×18（李晴晴私聊派工验证系列：@lqq-tvmonitor/lqq-admonitor/lqq-issue-dispatcher/lqq-monitor-data/lqq-monitor-logger/lqq-report/lqq-monitor-intra-api/lqq-monitor-mcp 各agent署名测试回复）无通知渠道跳过通知；11/27 18:16 ADM-262 updated（当前in_review）+ new_comment（lqq-tvmonitor：我会只读取任务上下文，并按交接要求返回指定文本。H262-T6N4）无通知渠道跳过通知；12/09 17:49 ADM-262 in_review→done 已闭环，无通知渠道跳过通知；12/09 17:49 ADM-261 in_review→done 已闭环，无通知渠道跳过通知 |
 
 ## 2026-11-16
 
@@ -458,7 +458,7 @@ _每次分发后即时更新。_
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-275 | [TVM] 多维任务下载404排查（taskId=1143096/1143207） | 2026-11-23 | Loop adm-pm助手专家 | in_progress | 提需人：邢思源；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级P0/urgent；后端接口问题；所属tv-web；涉及taskId=1143096(手动下载)+1143207(自动报告)；下载链接404；labels: type/investigate+tech/backend+svc/tv-web；issue ID: e0fc2993-f69f-431d-8343-b272828b11c7；已发卡片通知邢思源；11/23 17:13 指派人变更（adm-pm助手专家→b43775cd，转指派）非通知类型；11/23 17:17 状态变更（todo→in_progress）非通知类型；11/23 17:18 拆分新子任务 ADM-276（只读根因分析，assignee lqq-tvmonitor），已通知群聊@邢思源；11/25 11:19 ADM-276 指派人变更（02c8a8d1→36b65f85），非通知类型；11/25 13:22 ADM-276 状态变更 in_progress→in_review（请验收），已通知群聊@邢思源；11/25 13:22 拆分新子任务 ADM-283（COS 上传有限重试、失败日志及 Octo 单次告警开发），已通知群聊@邢思源；11/25 13:25 ADM-283 状态变更 in_progress→in_review（请验收），已通知群聊@邢思源；11/25 13:30 ADM-283 in_review→in_progress（非通知类型） |
+| ADM-275 | [TVM] 多维任务下载404排查（taskId=1143096/1143207） | 2026-11-23 | Loop adm-pm助手专家 | done | 提需人：邢思源；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级P0/urgent；后端接口问题；所属tv-web；涉及taskId=1143096(手动下载)+1143207(自动报告)；下载链接404；labels: type/investigate+tech/backend+svc/tv-web；issue ID: e0fc2993-f69f-431d-8343-b272828b11c7；已发卡片通知邢思源；11/23 17:13 指派人变更（adm-pm助手专家→b43775cd，转指派）非通知类型；11/23 17:17 状态变更（todo→in_progress）非通知类型；11/23 17:18 拆分新子任务 ADM-276（只读根因分析，assignee lqq-tvmonitor），已通知群聊@邢思源；11/25 11:19 ADM-276 指派人变更（02c8a8d1→36b65f85），非通知类型；11/25 13:22 ADM-276 状态变更 in_progress→in_review（请验收），已通知群聊@邢思源；11/25 13:22 拆分新子任务 ADM-283（COS 上传有限重试、失败日志及 Octo 单次告警开发），已通知群聊@邢思源；11/25 13:25 ADM-283 状态变更 in_progress→in_review（请验收），已通知群聊@邢思源；11/25 13:30 ADM-283 in_review→in_progress（非通知类型）；12/09 17:49 ADM-276 in_review→done 已闭环，已通知群聊@邢思源；12/09 17:51 ADM-275 in_progress→done 已闭环，已通知群聊@邢思源；12/09 17:52 ADM-283 in_progress→done 已闭环，已通知群聊@邢思源 |
 | ADM-281 | 【海信】11.18 批次 round1 重传 + round2 计算（舒肤佳素材修正） | 未知 | d5ca704c（member/吴坤城） | todo | 提需人：未知；无通知渠道记录（Loop内自建，非标准PRD分发）；issue ID: 3d9cec4c-3b73-47b2-aca8-dd62a2ee4f60；11/24 19:14 updated（非通知类型）；11/24 19:14 new_comment（round2 输入已生成，文件20261120_round2.csv，md5:1ba7802b2ba91f98093ebf5db286b56f），无通知渠道跳过通知 |
 
 ## 2026-12-03
