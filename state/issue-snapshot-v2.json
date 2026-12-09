@@ -1,4 +1,13 @@
 {
+  "ADM-296": {
+    "id": "11f3c294-5280-4bd5-8b00-965fd016b734",
+    "status": "done",
+    "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
+    "assignee_type": "member",
+    "updated_at": "2026-12-09T11:29:23+08:00",
+    "title": "[TVM] 活动列表筛选Zespri广告主下载时每条活动重复两行",
+    "parent_issue_id": null
+  },
   "ADM-293": {
     "id": "1a806c8f-e833-45de-b769-cfad0fd94e7d",
     "status": "done",
@@ -6,6 +15,15 @@
     "assignee_type": "member",
     "updated_at": "2026-12-07T19:10:10+08:00",
     "title": "易车IPV6流量返回内网IP问题bug修复",
+    "parent_issue_id": null
+  },
+  "ADM-295": {
+    "id": "bfbb8c32-a154-44df-88f9-6a571afbc838",
+    "status": "in_progress",
+    "assignee_id": "02c8a8d1-cd10-4739-a17a-9fefbec5cbfa",
+    "assignee_type": "member",
+    "updated_at": "2026-12-09T17:53:29+08:00",
+    "title": "[ADM] 多维下载文件预估曝光和预估点击的小数显示",
     "parent_issue_id": null
   },
   "ADM-294": {
@@ -37,19 +55,19 @@
   },
   "ADM-289": {
     "id": "b7544e3d-35c7-479e-b38c-77353bb16bb4",
-    "status": "in_progress",
+    "status": "done",
     "assignee_id": "02c8a8d1-cd10-4739-a17a-9fefbec5cbfa",
     "assignee_type": "member",
-    "updated_at": "2026-12-03T11:05:29+08:00",
+    "updated_at": "2026-12-09T17:37:47+08:00",
     "title": "[ADM]多维 任务大疆哔哩哔哩 CAID(MD5) 曝光回传率排查记录",
     "parent_issue_id": null
   },
   "ADM-286": {
     "id": "5f378315-f3c2-4174-bf9f-10905d638d6d",
-    "status": "in_progress",
+    "status": "done",
     "assignee_id": "41eee17b-bcb6-44a1-a091-6dc4b000aaed",
     "assignee_type": "expert",
-    "updated_at": "2026-11-30T14:46:02+08:00",
+    "updated_at": "2026-12-09T17:59:35+08:00",
     "title": "[Crutch] Media_By Month List 按报表月过滤点位",
     "parent_issue_id": null
   },
@@ -73,10 +91,10 @@
   },
   "ADM-285": {
     "id": "d144ffa2-b533-47de-8be0-110b1ec89bda",
-    "status": "in_progress",
+    "status": "in_review",
     "assignee_id": "36b65f85-19d2-43db-a44f-7059bb68a8be",
     "assignee_type": "expert",
-    "updated_at": "2026-11-30T10:46:49+08:00",
+    "updated_at": "2026-12-09T17:53:39+08:00",
     "title": "[TVM] 多维 API 固定模板任务提交校验与网站对齐",
     "parent_issue_id": null
   },
@@ -100,10 +118,10 @@
   },
   "ADM-283": {
     "id": "afc1624c-89b0-4a91-b830-627c8e5d3788",
-    "status": "in_progress",
+    "status": "done",
     "assignee_id": "36b65f85-19d2-43db-a44f-7059bb68a8be",
     "assignee_type": "expert",
-    "updated_at": "2026-11-25T13:30:57+08:00",
+    "updated_at": "2026-12-09T17:52:17+08:00",
     "title": "[TVM] COS 上传有限重试、失败日志及 Octo 单次告警开发",
     "parent_issue_id": "e0fc2993-f69f-431d-8343-b272828b11c7"
   },
@@ -163,19 +181,19 @@
   },
   "ADM-276": {
     "id": "a4e57798-472f-4490-866c-8e59341f012b",
-    "status": "in_review",
+    "status": "done",
     "assignee_id": "36b65f85-19d2-43db-a44f-7059bb68a8be",
     "assignee_type": "expert",
-    "updated_at": "2026-11-25T13:22:57+08:00",
+    "updated_at": "2026-12-09T17:48:55+08:00",
     "title": "[TVM] 多维任务下载404排查（子任务：只读根因分析）",
     "parent_issue_id": "e0fc2993-f69f-431d-8343-b272828b11c7"
   },
   "ADM-275": {
     "id": "e0fc2993-f69f-431d-8343-b272828b11c7",
-    "status": "in_progress",
+    "status": "done",
     "assignee_id": "b43775cd-7623-49bf-9ce9-763352dbbc91",
     "assignee_type": "expert",
-    "updated_at": "2026-11-23T17:17:41+08:00",
+    "updated_at": "2026-12-09T17:51:12+08:00",
     "title": "[TVM] 多维任务下载404排查（taskId=1143096/1143207）",
     "parent_issue_id": null
   },
@@ -226,10 +244,10 @@
   },
   "ADM-269": {
     "id": "78e22e19-6c87-4397-8a6d-f9b128cc2881",
-    "status": "in_review",
+    "status": "done",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-11-18T16:19:44+08:00",
+    "updated_at": "2026-12-09T14:36:45+08:00",
     "title": "[ADM/TVM] M+模块增加快手数据特殊处理标识",
     "parent_issue_id": null
   },
@@ -280,10 +298,10 @@
   },
   "ADM-262": {
     "id": "4b702797-e272-45a2-9c03-f7e2c806f076",
-    "status": "in_review",
+    "status": "done",
     "assignee_id": "36b65f85-19d2-43db-a44f-7059bb68a8be",
     "assignee_type": "expert",
-    "updated_at": "2026-11-27T18:16:28+08:00",
+    "updated_at": "2026-12-09T17:49:18+08:00",
     "title": "【只读联调】查询本机 monitor 与 monitor-api 当前分支",
     "parent_issue_id": "606f31a6-d527-42cc-b539-fda8e8e9ae67"
   },
@@ -298,10 +316,10 @@
   },
   "ADM-261": {
     "id": "606f31a6-d527-42cc-b539-fda8e8e9ae67",
-    "status": "in_review",
+    "status": "done",
     "assignee_id": "b43775cd-7623-49bf-9ce9-763352dbbc91",
     "assignee_type": "expert",
-    "updated_at": "2026-11-12T18:26:40+08:00",
+    "updated_at": "2026-12-09T17:49:29+08:00",
     "title": "【联调测试】【只读】lqq服务器调度至本机查询当前分支",
     "parent_issue_id": null
   },
@@ -361,10 +379,10 @@
   },
   "ADM-252": {
     "id": "445e2dac-83c9-4012-a783-80307a8f9433",
-    "status": "in_review",
+    "status": "done",
     "assignee_id": "02c8a8d1-cd10-4739-a17a-9fefbec5cbfa",
     "assignee_type": "member",
-    "updated_at": "2026-11-11T16:06:32+08:00",
+    "updated_at": "2026-12-09T17:50:04+08:00",
     "title": "[TVM] 活动4148436 SIVT总列数据异常（服务端返回曝光全量）",
     "parent_issue_id": null
   },
