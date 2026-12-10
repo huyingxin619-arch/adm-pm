@@ -20,9 +20,9 @@
   "ADM-295": {
     "id": "bfbb8c32-a154-44df-88f9-6a571afbc838",
     "status": "in_progress",
-    "assignee_id": "02c8a8d1-cd10-4739-a17a-9fefbec5cbfa",
-    "assignee_type": "member",
-    "updated_at": "2026-12-09T17:53:29+08:00",
+    "assignee_id": "41eee17b-bcb6-44a1-a091-6dc4b000aaed",
+    "assignee_type": "expert",
+    "updated_at": "2026-12-10T13:57:37+08:00",
     "title": "[ADM] 多维下载文件预估曝光和预估点击的小数显示",
     "parent_issue_id": null
   },
@@ -37,10 +37,10 @@
   },
   "ADM-292": {
     "id": "402670ea-7005-45d3-af88-39d57a091292",
-    "status": "in_review",
+    "status": "done",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-12-07T17:03:12+08:00",
+    "updated_at": "2026-12-10T10:45:44+08:00",
     "title": "**需求草稿｜ADM 字节系媒体列表新增 Douyin-Exposure RTB**",
     "parent_issue_id": null
   },
@@ -118,10 +118,10 @@
   },
   "ADM-283": {
     "id": "afc1624c-89b0-4a91-b830-627c8e5d3788",
-    "status": "done",
+    "status": "in_review",
     "assignee_id": "36b65f85-19d2-43db-a44f-7059bb68a8be",
     "assignee_type": "expert",
-    "updated_at": "2026-12-09T17:52:17+08:00",
+    "updated_at": "2026-12-10T09:41:39+08:00",
     "title": "[TVM] COS 上传有限重试、失败日志及 Octo 单次告警开发",
     "parent_issue_id": "e0fc2993-f69f-431d-8343-b272828b11c7"
   },
