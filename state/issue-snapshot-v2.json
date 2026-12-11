@@ -1,4 +1,13 @@
 {
+  "ADM-298": {
+    "id": "f2048152-7e80-4c1c-8df2-f95dce36f65d",
+    "status": "todo",
+    "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
+    "assignee_type": "member",
+    "updated_at": "2026-12-11T16:57:11+08:00",
+    "title": "[TVM] est_click/est_click_day 参数数据类型变更为浮点类型",
+    "parent_issue_id": null
+  },
   "ADM-296": {
     "id": "11f3c294-5280-4bd5-8b00-965fd016b734",
     "status": "done",
@@ -15,6 +24,15 @@
     "assignee_type": "member",
     "updated_at": "2026-12-07T19:10:10+08:00",
     "title": "易车IPV6流量返回内网IP问题bug修复",
+    "parent_issue_id": null
+  },
+  "ADM-297": {
+    "id": "61ccff54-d6ca-4879-a350-50af8e7f9a70",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-11T15:06:38+08:00",
+    "title": "TVM数据中心批量任务日志压缩和删除",
     "parent_issue_id": null
   },
   "ADM-295": {
