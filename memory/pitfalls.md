@@ -118,6 +118,23 @@
 
 **状态**：已解决，代码已推
 
+## P009 | 2026-12-15 | octo-daemon token 过期反复卡住建单，学习闭环未走完
+
+**现象**：王心宇 18:00 提需求（otv_multi v7），建单走 octo-daemon → 403 PROJECT_MEMBERSHIP_REQUIRED → 通知小胡刷新 token → 王心宇等不了自己建了。小胡批评「怎么又犯了相同问题」。
+
+**根因**：11/03 已学到「octo-cli + bot token 能建单，octo-daemon user token 通道有问题」，但这条学习只落了 memory 日志，**没有固化到 AGENTS.md/TOOLS.md**。每次 session 重启读到的是规则文件，里面没有这条规则，所以又默认走 octo-daemon → 失败 → 通知小胡。学习闭环六问里 How（行为改变验证标准）从未定义。
+
+**解法**：
+1. AGENTS.md Loop Issue 创建铁律新增「建单工具：octo-cli + bot token，不走 octo-daemon」
+2. TOOLS.md 新增「Loop Issue 建单工具」章节，写明 octo-cli profile 和命令
+3. 验证标准：下次建单直接走 octo-cli，不再出现「token 过期通知小胡」
+
+**反面教材**：这是学习闭环未走完的典型案例——学了（11/03），记了（memory），但没改行为（规则文件没更新），导致 12/15 重蹈覆辙。和 AGENTS.md 铁律 0「学习同步闭环」直接冲突。
+
+**状态**：已补闭环，规则已入 AGENTS.md + TOOLS.md
+
+---
+
 ## P008 | 2026-12-04 | @ 人时 uid 张冠李戴（关甜甜用了邢思源的 uid）
 
 **现象**：通知关甜甜 ADM-292 创建结果时，`@[3fa394ab33c44b64b047286582c6c48b:关甜甜]` 用的 uid 实际是邢思源的。小胡指出「艾特方式不对」。

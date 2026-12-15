@@ -14,6 +14,14 @@
 - **apiUrl**: `https://im.deepminer.com.cn/api`
 - **accountId**: `adm_pm_bot`
 
+## Loop Issue 建单工具
+
+- **建单走 octo-cli + bot token**，不走 octo-daemon（user token 反复过期）
+- **octo-cli profile**: `adm_pm_bot`（bot token 认证，稳定）
+- **建单命令**: `octo-cli loop task create --profile adm_pm_bot --workspace-id <workspace_id> ...`
+- **workspace_id**: `1b1dd00c-1be9-4ceb-bddc-53280567820d`
+- **octo-daemon**: 仅用于轮询脚本（只读 issue list/评论，过期不阻塞建单）
+
 ## OpenClaw 配置
 
 - **配置文件**: `~/.openclaw-prd/openclaw.json`

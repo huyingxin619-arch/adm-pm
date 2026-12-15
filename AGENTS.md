@@ -132,6 +132,7 @@
 **实施**：cron job `Loop issue 事件轮询` 每 3 分钟跑 `bash ~/.openclaw-adm_pm/workspace-pm/scripts/issue-poll.sh`，有事件就按规则发通知 + 更新两份日志
 
 ### Loop Issue 创建铁律
+- **建单工具：octo-cli + bot token，不走 octo-daemon**（2026-12-15 补闭环）：octo-daemon 的 user token 通道反复过期（10/20、11/03、12/04、12/15），每次都卡住等人工刷新。bot token 通道稳定。建单一律走 `octo-cli loop task create --profile adm_pm_bot`，**不走 octo-daemon**。轮询脚本仍走 octo-daemon（只读，过期不影响建单）
 - **确认指派人员**（2026-12-04 黄春波反馈建立）：创建 issue 前必须明确指派给具体人员。如果不确定指派谁，先问提需方/黄春波确认，**不先建任务再说**。不能默认指派给 adm-pm助手专家
 - **确认技术方向**：不确定前端/后端的，必须先问提需方确认，不自己猜
 - **确认所属项目**：必须问提需方明确涉及哪个项目（如 monitor-web/tv-api/admonitor 等），不自己推断
