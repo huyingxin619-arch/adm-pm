@@ -1,4 +1,13 @@
 {
+  "ADM-299": {
+    "id": "52835c36-fc7c-4bb6-9bff-3972c0cb4ed2",
+    "status": "todo",
+    "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
+    "assignee_type": "member",
+    "updated_at": "2026-12-15T18:14:14+08:00",
+    "title": "[ADM] otv_multi类升级研究(v7)_开发&跑数",
+    "parent_issue_id": "745c4d71-bf68-41bc-b06c-359c05cc7c8a"
+  },
   "ADM-298": {
     "id": "f2048152-7e80-4c1c-8df2-f95dce36f65d",
     "status": "todo",
@@ -37,10 +46,10 @@
   },
   "ADM-295": {
     "id": "bfbb8c32-a154-44df-88f9-6a571afbc838",
-    "status": "in_progress",
+    "status": "in_review",
     "assignee_id": "41eee17b-bcb6-44a1-a091-6dc4b000aaed",
     "assignee_type": "expert",
-    "updated_at": "2026-12-10T13:57:37+08:00",
+    "updated_at": "2026-12-15T09:58:58+08:00",
     "title": "[ADM] 多维下载文件预估曝光和预估点击的小数显示",
     "parent_issue_id": null
   },
