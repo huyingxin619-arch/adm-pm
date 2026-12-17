@@ -45,7 +45,7 @@
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-298 | [TVM] est_click/est_click_day 参数数据类型变更为浮点类型 | 2026-12-11 | 黄春波（member） | todo | 提需人：关甜甜；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级high；修改范围：TVM-API + ADM MCP；/monitortv/v1/spot/saveorupdate 的 est_click、est_click_day 改为浮点类型支持2位小数；issue ID: f2048152-7e80-4c1c-8df2-f95dce36f65d；已发卡片通知群聊@关甜甜 |
+| ADM-298 | [TVM] est_click/est_click_day 参数数据类型变更为浮点类型 | 2026-12-11 | 黄春波（member） | in_review | 提需人：关甜甜；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级high；修改范围：TVM-API + ADM MCP；/monitortv/v1/spot/saveorupdate 的 est_click、est_click_day 改为浮点类型支持2位小数；issue ID: f2048152-7e80-4c1c-8df2-f95dce36f65d；已发卡片通知群聊@关甜甜；12/17 17:16 状态变更 todo→in_review（请验收），已通知群聊@关甜甜 |
 
 ## 2026-12-03
 
