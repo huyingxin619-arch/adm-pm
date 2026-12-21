@@ -1,4 +1,22 @@
 {
+  "ADM-301": {
+    "id": "a4bc0984-8ebf-45b7-9ffc-6c29007abe70",
+    "status": "todo",
+    "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
+    "assignee_type": "member",
+    "updated_at": "2026-12-21T16:58:25+08:00",
+    "title": "ADM新增20261221版PMO panel（格式转换与上线）",
+    "parent_issue_id": null
+  },
+  "ADM-300": {
+    "id": "9199bd4d-659d-4c5e-9e71-f953879e24c9",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-21T16:48:40+08:00",
+    "title": "2026H1 PMO panel在PMO打通模块上线",
+    "parent_issue_id": null
+  },
   "ADM-299": {
     "id": "52835c36-fc7c-4bb6-9bff-3972c0cb4ed2",
     "status": "todo",
