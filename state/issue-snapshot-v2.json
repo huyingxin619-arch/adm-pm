@@ -1,4 +1,13 @@
 {
+  "ADM-302": {
+    "id": "0378a686-96aa-42d7-ae2f-2d29276a6ef8",
+    "status": "done",
+    "assignee_id": "37f8ed8c-7925-4e01-8fce-25283fa67d64",
+    "assignee_type": "member",
+    "updated_at": "2026-12-22T18:28:03+08:00",
+    "title": "[ADM] 基础数据-海外、港澳台数据统计&举证需求（活动2522238/点位9B66N/日期2026-12-18）",
+    "parent_issue_id": null
+  },
   "ADM-301": {
     "id": "a4bc0984-8ebf-45b7-9ffc-6c29007abe70",
     "status": "todo",
