@@ -130,7 +130,8 @@ def main():
         return 1
 
     resp = json.loads(out)
-    tasks = resp.get("data", [])
+    raw_data = resp.get("data")
+    tasks = raw_data if isinstance(raw_data, list) else []
 
     # 支持 API 分页：如果 total > page_size，继续拉取
     pagination = resp.get("_pagination", {})
@@ -149,7 +150,11 @@ def main():
         if not page_out:
             break
         page_resp = json.loads(page_out)
-        tasks.extend(page_resp.get("data", []))
+        page_data = page_resp.get("data")
+        if isinstance(page_data, list):
+            tasks.extend(page_data)
+        else:
+            break
 
     issues = tasks
 
