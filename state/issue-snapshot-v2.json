@@ -1,4 +1,40 @@
 {
+  "ADM-308": {
+    "id": "8661a5db-16e9-4a52-8a26-5e5555c3462c",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-24T15:49:34+08:00",
+    "title": "OTT 像素测试流（独立任务式）：输入 zip（输入表含 CMP Creative ID 映射 + N 张穷举表）→ 按指定日期重跑宽表 + 报告",
+    "parent_issue_id": null
+  },
+  "ADM-307": {
+    "id": "97345450-34d0-46a9-884a-f9f389118f5f",
+    "status": "done",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-24T17:59:11+08:00",
+    "title": "像素任务单 Creative ID 新增 all 选项（取消必填，按 SPID 展开全部 creative）",
+    "parent_issue_id": null
+  },
+  "ADM-306": {
+    "id": "a241c9b7-8e30-4471-8690-ca9f9c0b9475",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-24T11:48:23+08:00",
+    "title": "OTT 像素报告制作 工程化固定：任务单→报告 xlsx（含口径/坑清单）",
+    "parent_issue_id": null
+  },
+  "ADM-305": {
+    "id": "6aaa37ae-9842-4eef-8c57-29eaf600bff1",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-24T11:48:18+08:00",
+    "title": "OTT 像素宽表生产 工程化固定：脚本→固定生产（含口径/坑清单）",
+    "parent_issue_id": null
+  },
   "ADM-302": {
     "id": "0378a686-96aa-42d7-ae2f-2d29276a6ef8",
     "status": "done",
@@ -6,6 +42,15 @@
     "assignee_type": "member",
     "updated_at": "2026-12-22T18:28:03+08:00",
     "title": "[ADM] 基础数据-海外、港澳台数据统计&举证需求（活动2522238/点位9B66N/日期2026-12-18）",
+    "parent_issue_id": null
+  },
+  "ADM-304": {
+    "id": "97e90461-12a0-4a78-9f02-89b1730cbf5f",
+    "status": "todo",
+    "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
+    "assignee_type": "member",
+    "updated_at": "2026-12-24T11:15:48+08:00",
+    "title": "[TVM] PMO打通模块新增panel：pmo_panel.2026H1_20261221",
     "parent_issue_id": null
   },
   "ADM-303": {
@@ -73,10 +118,10 @@
   },
   "ADM-297": {
     "id": "61ccff54-d6ca-4879-a350-50af8e7f9a70",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-12-11T15:06:38+08:00",
+    "updated_at": "2026-12-24T18:00:45+08:00",
     "title": "TVM数据中心批量任务日志压缩和删除",
     "parent_issue_id": null
   },
@@ -199,10 +244,10 @@
   },
   "ADM-281": {
     "id": "3d9cec4c-3b73-47b2-aca8-dd62a2ee4f60",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-24T19:14:51+08:00",
+    "updated_at": "2026-12-24T17:59:29+08:00",
     "title": "【海信】11.18 批次 round1 重传 + round2 计算（舒肤佳素材修正）",
     "parent_issue_id": null
   },
@@ -226,10 +271,10 @@
   },
   "ADM-278": {
     "id": "2e093ba9-6c19-430d-a14c-bcb8c86acbfb",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-24T11:37:30+08:00",
+    "updated_at": "2026-12-24T17:59:36+08:00",
     "title": "快手11月1-3日丢数M+跑数适配-PMO模块",
     "parent_issue_id": null
   },
@@ -280,10 +325,10 @@
   },
   "ADM-272": {
     "id": "65314f16-3e51-49ab-a9fc-8508989033f1",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-19T22:29:55+08:00",
+    "updated_at": "2026-12-24T18:00:23+08:00",
     "title": "【海信】11.17 贴片像素测试批次：日志清洗 + CMP round1 上传与 round2 输出",
     "parent_issue_id": null
   },
@@ -388,10 +433,10 @@
   },
   "ADM-260": {
     "id": "1b765d3b-9ea2-4ffa-b1c1-5549f809aa99",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-12T11:04:43+08:00",
+    "updated_at": "2026-12-24T18:00:55+08:00",
     "title": "[ADM] 10.28 小米+海信 OTT SIVT 指标按 session_id 回传情况拆分输出",
     "parent_issue_id": null
   },
@@ -451,19 +496,19 @@
   },
   "ADM-251": {
     "id": "5a075eb8-69c6-4c22-85ac-1cda1b850797",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-10T15:27:08+08:00",
+    "updated_at": "2026-12-24T18:00:36+08:00",
     "title": "OTT 宽表核对与统一生产交接：优先 10.28 小米/海信，其次 小米 10.21 / 芒果 10.15-18 / 海信 9.22",
     "parent_issue_id": "a6bf0ffd-268e-461c-994f-76e90292ead8"
   },
   "ADM-250": {
     "id": "a6fa6e5a-2485-4c89-af29-282047e71009",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-10T10:48:53+08:00",
+    "updated_at": "2026-12-24T18:01:50+08:00",
     "title": "OTT 验证帧接入：实时排除 phsv≠0，ETL 新增 tp=bit，tirule/tvrmFilter 放行",
     "parent_issue_id": "a6bf0ffd-268e-461c-994f-76e90292ead8"
   },
@@ -613,10 +658,10 @@
   },
   "ADM-232": {
     "id": "a6bf0ffd-268e-461c-994f-76e90292ead8",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-05T11:16:48+08:00",
+    "updated_at": "2026-12-24T17:59:42+08:00",
     "title": "OTT 验证帧并入标准 ETL（tp=bit）—需求文档与流程说明",
     "parent_issue_id": null
   },
@@ -937,10 +982,10 @@
   },
   "ADM-194": {
     "id": "4b4065f9-3ca5-49e3-99f7-6074d6eb1d9e",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-10-27T12:07:24+08:00",
+    "updated_at": "2026-12-24T18:00:09+08:00",
     "title": "[TVM] PHSV 日志提取：SFTP 批量输入 + 按周/按月跑数流程",
     "parent_issue_id": null
   },
