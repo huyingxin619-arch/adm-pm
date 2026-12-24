@@ -415,7 +415,7 @@ _每次分发后即时更新。_
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-194 | [TVM] PHSV 日志提取：SFTP 批量输入 + 按周/按月跑数流程 | 2026-10-27 | 吴坤城（member: d5ca704c） | todo | 提需人：邢思源（creator_octo_uid: 3fa394ab33c44b64b047286582c6c48b）；无通知渠道记录（issue描述中无通知渠道字段，Loop内自建）；issue ID: 4b4065f9-3ca5-49e3-99f7-6074d6eb1d9e；10/27 12:07 新评论×2（@comment_v2.txt + CSV模板格式校验修正：date改为YYYYMMDD纯数字）无通知渠道跳过通知；10/29 14:45 新评论（新批次已上传：/TVM_PHSV/upload/phsv_input_20261029.csv，291字节12行数据，日期均为20261028，范围P&G FY2526程序化测试tracking code 20261026版，海信4组+小米2组，每组BB/IB）无通知渠道跳过通知 |
+| ADM-194 | [TVM] PHSV 日志提取：SFTP 批量输入 + 按周/按月跑数流程 | 2026-10-27 | 吴坤城（member: d5ca704c） | done | 提需人：邢思源（creator_octo_uid: 3fa394ab33c44b64b047286582c6c48b）；无通知渠道记录（issue描述中无通知渠道字段，Loop内自建）；issue ID: 4b4065f9-3ca5-49e3-99f7-6074d6eb1d9e；10/27 12:07 新评论×2（@comment_v2.txt + CSV模板格式校验修正：date改为YYYYMMDD纯数字）无通知渠道跳过通知；10/29 14:45 新评论（新批次已上传：/TVM_PHSV/upload/phsv_input_20261029.csv，291字节12行数据，日期均为20261028，范围P&G FY2526程序化测试tracking code 20261026版，海信4组+小米2组，每组BB/IB）无通知渠道跳过通知；12/24 18:00 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
 
 ## 2026-10-26
 
@@ -464,7 +464,7 @@ _每次分发后即时更新。_
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-260 | [ADM] 10.28 小米+海信 OTT SIVT 指标按 session_id 回传情况拆分输出 | 2026-11-11 | d5ca704c（member） | todo | 提需人：未知；无通知渠道记录（Loop内自建）；11/12 11:04 updated（非通知类型跳过通知）；11/12 11:04 new_comment（模板已按4列格式修正），无通知渠道跳过通知 |
+| ADM-260 | [ADM] 10.28 小米+海信 OTT SIVT 指标按 session_id 回传情况拆分输出 | 2026-11-11 | d5ca704c（member） | done | 提需人：未知；无通知渠道记录（Loop内自建）；11/12 11:04 updated（非通知类型跳过通知）；11/12 11:04 new_comment（模板已按4列格式修正），无通知渠道跳过通知；12/24 18:00 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
 | ADM-261 | 【联调测试】【只读】lqq服务器调度至本机查询当前分支 | 2026-11-12 | lqq-issue-dispatcher | done | 提需人：李晴晴；无通知渠道记录（联调测试issue，非标准PRD分发）；11/12 ADM-262 子任务由 lqq-issue-dispatcher 自动拆分（指派 lqq-admonitor）；11/12 18:23 ADM-262 new_comment（只读查询完成：hostname=Lqq的电脑，monitor分支ADM-225-bugfix，monitor-api分支信息），无通知渠道跳过通知；11/25 ADM-262 assignee_change（41eee17b→36b65f85 lqq-tvmonitor）非通知类型跳过通知；11/25 ADM-262 new_comment×4（①评论功能测试②lqq-admonitor核对任务上下文③@lqq-tvmonitor署名验证请求④lqq-tvmonitor专家署名测试回复）无通知渠道跳过通知；11/27 ADM-262 updated（当前in_review）+ new_comment×18（李晴晴私聊派工验证系列：@lqq-tvmonitor/lqq-admonitor/lqq-issue-dispatcher/lqq-monitor-data/lqq-monitor-logger/lqq-report/lqq-monitor-intra-api/lqq-monitor-mcp 各agent署名测试回复）无通知渠道跳过通知；11/27 18:16 ADM-262 updated（当前in_review）+ new_comment（lqq-tvmonitor：我会只读取任务上下文，并按交接要求返回指定文本。H262-T6N4）无通知渠道跳过通知；12/09 17:49 ADM-262 in_review→done 已闭环，无通知渠道跳过通知；12/09 17:49 ADM-261 in_review→done 已闭环，无通知渠道跳过通知 |
 
 ## 2026-11-16
@@ -486,4 +486,9 @@ _每次分发后即时更新。_
 |---------|------|----------|--------|------|------|
 | ADM-259 | 爱奇艺TVM快照方案前瞻 | 2026-11-11 | f94884fb（member） | todo | 提需人：未知；无通知渠道记录（Loop内自建，非标准PRD分发）；issue ID: a5235a06-87cf-4138-80a2-1dd876e65647；12/03 16:02 拆分新子任务 ADM-291（爱奇艺TVM快照12月提供第一版），无通知渠道跳过通知 |
 | ADM-291 | 爱奇艺TVM快照12月提供第一版 | 2026-12-03 | 未指派 | todo | 提需人：未知；无通知渠道记录（Loop内自建，子任务，parent: ADM-259）；issue ID: 8ec5b7d9-a30b-4c48-8cc7-32d14658ee11；12/03 16:02 新建子任务，无通知渠道跳过通知；12/03 16:03 updated（当前todo），无通知渠道跳过通知 |
+| ADM-232 | OTT 验证帧接入相关需求（父需求） | 未知 | 未知 | done | 无通知渠道记录（Loop内自建）；子任务 ADM-250/ADM-251 已闭环；12/24 18:01 ADM-250 todo→done 已闭环；12/24 18:00 ADM-251 todo→done 已闭环；无通知渠道跳过通知 |
+| ADM-250 | OTT 验证帧接入：实时排除 phsv≠0，ETL 新增 tp=bit，tirule/tvrmFilter 放行 | 未知 | 未知 | done | 无通知渠道记录（Loop内自建，子任务，parent: ADM-232）；12/24 18:01 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
+| ADM-251 | OTT 宽表核对与统一生产交接：优先 10.28 小米/海信，其次 小米 10.21 / 芒果 10.15-18 / 海信 9.22 | 未知 | 未知 | done | 无通知渠道记录（Loop内自建，子任务，parent: ADM-232）；12/24 18:00 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
+| ADM-272 | 【海信】11.17 贴片像素测试批次：日志清洗 + CMP round1 上传与 round2 输出 | 未知 | 未知 | done | 无通知渠道记录（Loop内自建）；12/24 18:00 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
+| ADM-297 | TVM数据中心批量任务日志压缩和删除 | 未知 | 未知 | done | 无通知渠道记录（Loop内自建）；12/24 18:00 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
 
