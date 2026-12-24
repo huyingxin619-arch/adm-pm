@@ -148,7 +148,7 @@
 | ADM-263 | [ADM] 报告归档模块下载报告封面防伪二维码扫码无响应 | 已完成 | Loop adm-pm助手专家 | 2026-11-20 10:39 | 提需人：吴济；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级high；所有报告封面防伪二维码扫码无响应；issue ID: eff59a7b-2534-4e31-a42c-09ed3fc3638c；labels: svc/ui-report+tech/backend+type/investigate；11/20 10:39 todo→done 已闭环，已通知群聊@吴济 |
 | ADM-277 | 【PG】快手同源1101-1103缺数日志 SIVT计算、重出SIVT报告 | 已完成 | 杨春雪（member） | 2026-11-25 16:20 | 提需人：王心宇；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级P0/urgent；Due 11/26；11/24 11:33 状态变更 todo→in_progress（非通知类型）；11/25 16:20 状态变更 in_progress→done 已闭环，已通知群聊@王心宇 |
 | ADM-280 | ADM前端上线20260520版PMO panel | 已完成 | 未知 | 2026-11-24 17:35 | 无通知渠道记录（distribution-log中无此issue记录）；11/24 17:35 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
-| ADM-281 | 【海信】11.18 批次 round1 重传 + round2 计算（舒肤佳素材修正） | todo | d5ca704c（member/吴坤城） | 2026-11-24 19:17 | 提需人：未知；无通知渠道记录（Loop内自建）；11/24 19:14 updated（非通知类型）；11/24 19:14 new_comment（round2 输入已生成），无通知渠道跳过通知 |
+| ADM-281 | 【海信】11.18 批次 round1 重传 + round2 计算（舒肤佳素材修正） | 已完成 | d5ca704c（member/吴坤城） | 2026-12-24 17:59 | 提需人：未知；无通知渠道记录（Loop内自建）；11/24 19:14 updated（非通知类型）；11/24 19:14 new_comment（round2 输入已生成）；12/24 17:59 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
 | ADM-282 | 【ADM系统-多维】real_deviceId_imp等4个指标前端聚合计算方式确认 | 已完成 | 黄春波（member） | 2026-11-25 10:35 | 提需人：王心宇；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级P0/urgent；11/25 10:35 状态变更 todo→done 已闭环，已通知群聊@王心宇 |
 | ADM-284 | [ADM] 计算机型报告md字段匹配babel机型表改为模糊匹配 | 开发中 | 陈鹏（member） | 2026-11-30 16:37 | 提需人：吴济；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级P1/high；Due 12/31；11/30 16:37 状态变更 todo→in_progress（非通知类型） |
 | ADM-153 | [ADM] ETL UA解析：鸿蒙UA被Linux层压成PC端 | 已完成 | 于长亮（member） | 2026-11-30 18:18 | 提需人：邢思源；无通知渠道记录；11/30 18:18 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
