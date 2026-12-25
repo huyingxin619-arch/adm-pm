@@ -1,4 +1,22 @@
 {
+  "ADM-310": {
+    "id": "86c2f5a1-59ca-445d-84bc-766275b1b3f7",
+    "status": "todo",
+    "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
+    "assignee_type": "member",
+    "updated_at": "2026-12-25T15:04:19+08:00",
+    "title": "[ADM] 高危IP名单(h2)生产逻辑梳理",
+    "parent_issue_id": null
+  },
+  "ADM-309": {
+    "id": "f43f0204-dbf9-4d04-8310-9d41e2288f7e",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-25T12:05:05+08:00",
+    "title": "OTT 像素报告 2 项改动：去 Brand 列 / 输出回传重复 68 行日志明细",
+    "parent_issue_id": null
+  },
   "ADM-308": {
     "id": "8661a5db-16e9-4a52-8a26-5e5555c3462c",
     "status": "todo",
@@ -46,10 +64,10 @@
   },
   "ADM-304": {
     "id": "97e90461-12a0-4a78-9f02-89b1730cbf5f",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "cab5ac70-983c-42de-bf13-4c1dd2f4f231",
     "assignee_type": "member",
-    "updated_at": "2026-12-24T11:15:48+08:00",
+    "updated_at": "2026-12-25T14:52:33+08:00",
     "title": "[TVM] PMO打通模块新增panel：pmo_panel.2026H1_20261221",
     "parent_issue_id": null
   },
@@ -64,10 +82,10 @@
   },
   "ADM-301": {
     "id": "a4bc0984-8ebf-45b7-9ffc-6c29007abe70",
-    "status": "in_progress",
+    "status": "done",
     "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
     "assignee_type": "member",
-    "updated_at": "2026-12-23T10:11:03+08:00",
+    "updated_at": "2026-12-25T10:04:23+08:00",
     "title": "ADM新增20261221版PMO panel（格式转换与上线）",
     "parent_issue_id": null
   },
@@ -82,10 +100,10 @@
   },
   "ADM-299": {
     "id": "52835c36-fc7c-4bb6-9bff-3972c0cb4ed2",
-    "status": "todo",
+    "status": "in_progress",
     "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
     "assignee_type": "member",
-    "updated_at": "2026-12-15T18:14:14+08:00",
+    "updated_at": "2026-12-25T10:04:31+08:00",
     "title": "[ADM] otv_multi类升级研究(v7)_开发&跑数",
     "parent_issue_id": "745c4d71-bf68-41bc-b06c-359c05cc7c8a"
   },
