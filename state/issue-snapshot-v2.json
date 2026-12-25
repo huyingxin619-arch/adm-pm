@@ -10,10 +10,10 @@
   },
   "ADM-309": {
     "id": "f43f0204-dbf9-4d04-8310-9d41e2288f7e",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-12-25T12:05:05+08:00",
+    "updated_at": "2026-12-25T18:51:52+08:00",
     "title": "OTT 像素报告 2 项改动：去 Brand 列 / 输出回传重复 68 行日志明细",
     "parent_issue_id": null
   },
@@ -87,6 +87,15 @@
     "assignee_type": "member",
     "updated_at": "2026-12-25T10:04:23+08:00",
     "title": "ADM新增20261221版PMO panel（格式转换与上线）",
+    "parent_issue_id": null
+  },
+  "ADM-311": {
+    "id": "4c1c416e-0fb8-4eda-ac99-559641b3d266",
+    "status": "in_progress",
+    "assignee_id": "02c8a8d1-cd10-4739-a17a-9fefbec5cbfa",
+    "assignee_type": "member",
+    "updated_at": "2026-12-25T17:08:00+08:00",
+    "title": "[ADM] Babel 活动字段校验与数据质量治理阶段记录（预警 / 标准API校验 / 五字段分析）",
     "parent_issue_id": null
   },
   "ADM-300": {
