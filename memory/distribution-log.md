@@ -47,6 +47,7 @@
 |---------|------|----------|--------|------|------|
 | ADM-304 | [TVM] PMO打通模块新增panel：pmo_panel.2026H1_20261221 | 2026-12-24 | 黄春波（member） | done | 提需人：吴济；通知渠道：群:9f78c49daf00466a8eb58ede140f52b6；优先级urgent；Due 12/24；前端；tvmonitor项目；panel信息：pmo_panel.2026H1_20261221/commercialTVGraph_202611/population_202612/sceneIpLib_20210609/stableOTT_202612/calculateType=pmoScreen/pmPanel=Panel-PanelPool-PC-MB-PM-merge_Region-000000000000000000000008-City337.new5-City337.new5-City337.new5-merge_PanelMeta-pmoFormal.2026H1Universe_20261221193138；先上测试环境；issue ID: 97e90461-12a0-4a78-9f02-89b1730cbf5f；已发卡片通知群聊@吴济；12/25 14:52 状态变更 todo→done 已闭环，已通知群聊@吴济 |
 | ADM-301 | ADM新增20261221版PMO panel（格式转换与上线） | 未知 | 未知 | done | 无通知渠道记录（Loop内自建或未记录提需人）；12/25 10:04 状态变更 in_progress→done 已闭环；无通知渠道跳过通知 |
+| ADM-309 | OTT 像素报告 2 项改动：去 Brand 列 / 输出回传重复 68 行日志明细 | 未知 | 未知 | done | 无通知渠道记录（Loop内自建或未记录提需人）；12/25 18:51 状态变更 todo→done 已闭环；无通知渠道跳过通知 |
 
 ## 2026-12-22
 
