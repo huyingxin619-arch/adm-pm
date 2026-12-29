@@ -1,10 +1,10 @@
 {
   "ADM-313": {
     "id": "3ec68900-bc13-48d4-9c55-74fb9536cadf",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "37f8ed8c-7925-4e01-8fce-25283fa67d64",
     "assignee_type": "member",
-    "updated_at": "2026-12-28T17:58:49+08:00",
+    "updated_at": "2026-12-29T11:40:07+08:00",
     "title": "[ADM] 汉堡王-网易云音乐媒体，中国大陆与定向济南gap的IP举证（活动2522273/点位9B6D1,9B6D9,9B6DH/日期2026-12-01至2026-12-08）",
     "parent_issue_id": null
   },
@@ -19,10 +19,10 @@
   },
   "ADM-310": {
     "id": "86c2f5a1-59ca-445d-84bc-766275b1b3f7",
-    "status": "todo",
+    "status": "in_progress",
     "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
     "assignee_type": "member",
-    "updated_at": "2026-12-25T15:04:19+08:00",
+    "updated_at": "2026-12-29T17:47:08+08:00",
     "title": "[ADM] 高危IP名单(h2)生产逻辑梳理",
     "parent_issue_id": null
   },
@@ -55,19 +55,19 @@
   },
   "ADM-306": {
     "id": "a241c9b7-8e30-4471-8690-ca9f9c0b9475",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-12-24T11:48:23+08:00",
+    "updated_at": "2026-12-29T11:24:28+08:00",
     "title": "OTT 像素报告制作 工程化固定：任务单→报告 xlsx（含口径/坑清单）",
     "parent_issue_id": null
   },
   "ADM-305": {
     "id": "6aaa37ae-9842-4eef-8c57-29eaf600bff1",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-12-24T11:48:18+08:00",
+    "updated_at": "2026-12-29T11:46:03+08:00",
     "title": "OTT 像素宽表生产 工程化固定：脚本→固定生产（含口径/坑清单）",
     "parent_issue_id": null
   },
@@ -118,10 +118,10 @@
   },
   "ADM-300": {
     "id": "9199bd4d-659d-4c5e-9e71-f953879e24c9",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-12-23T14:16:42+08:00",
+    "updated_at": "2026-12-29T11:24:14+08:00",
     "title": "2026H1 PMO panel在PMO打通模块上线",
     "parent_issue_id": null
   },
@@ -352,10 +352,10 @@
   },
   "ADM-274": {
     "id": "7e929614-807c-461f-98a4-f021ac3a05fe",
-    "status": "todo",
+    "status": "done",
     "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
     "assignee_type": "member",
-    "updated_at": "2026-11-20T17:34:23+08:00",
+    "updated_at": "2026-12-29T11:46:13+08:00",
     "title": "ies-ott模块ta名称适配问题",
     "parent_issue_id": null
   },
