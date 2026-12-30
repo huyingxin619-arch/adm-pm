@@ -45,8 +45,8 @@
 
 | PRD编号 | 标题 | 分发日期 | 接收人 | 状态 | 备注 |
 |---------|------|----------|--------|------|------|
-| ADM-315 | [TVM] 大盘 osv 下 uuid_from 分布统计（20261201-20261230） | 2026-12-30 | 吴坤城（member） | todo | 提需人：王心宇；通知渠道：DM:03b1da44f59b437b8edb0be6800288cf；优先级high；大盘20261201-20261230每个osv下uuid_from分布；字段：osv/uuid_from/cnt；issue ID: f5b24062-f648-4e28-a503-3e8ceef81fc2；labels: type/investigate+tech/data-tvm+svc/tv-query；已发卡片通知DM@王心宇 |
-| ADM-316 | [TVM] 活动4148580 osv 下 uuid_from 分布统计（20261201-20261230） | 2026-12-30 | 吴坤城（member） | todo | 提需人：王心宇；通知渠道：DM:03b1da44f59b437b8edb0be6800288cf；优先级high；活动4148580/20261201-20261230每个osv下uuid_from分布；字段：osv/uuid_from/cnt；issue ID: a4792d2a-755d-4eab-b61c-b2d802269563；labels: type/investigate+tech/data-tvm+svc/tv-query；已发卡片通知DM@王心宇 |
+| ADM-315 | [TVM] osv 下 uuid_from 分布统计：大盘 + 活动4148580（20261201-20261230） | 2026-12-30 | 吴坤城（member） | todo | 提需人：王心宇；通知渠道：DM:03b1da44f59b437b8edb0be6800288cf；优先级high；①大盘20261201-20261230每个osv下uuid_from分布②活动4148580同期同维度；字段：osv/uuid_from/cnt；issue ID: f5b24062-f648-4e28-a503-3e8ceef81fc2；labels: type/investigate+tech/data-tvm+svc/tv-query；已发卡片通知DM@王心宇；原ADM-316已合并至此，ADM-316已cancelled |
+| ADM-316 | [TVM] 活动4148580 osv 下 uuid_from 分布统计（20261201-20261230） | 2026-12-30 | 吴坤城（member） | cancelled | 已合并到 ADM-315 作为第二部分；issue ID: a4792d2a-755d-4eab-b61c-b2d802269563 |
 
 ## 2026-12-29
 
