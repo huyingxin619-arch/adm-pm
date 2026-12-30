@@ -17,6 +17,15 @@
     "title": "【TVMonitor】排查 OTT 活动 4149513 中 TA 520539 属性为空并影响 DR 的原因",
     "parent_issue_id": null
   },
+  "ADM-316": {
+    "id": "a4792d2a-755d-4eab-b61c-b2d802269563",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-30T16:48:39+08:00",
+    "title": "[TVM] 活动4148580 osv 下 uuid_from 分布统计（20261201-20261230）",
+    "parent_issue_id": null
+  },
   "ADM-310": {
     "id": "86c2f5a1-59ca-445d-84bc-766275b1b3f7",
     "status": "in_progress",
@@ -24,6 +33,15 @@
     "assignee_type": "member",
     "updated_at": "2026-12-29T17:47:08+08:00",
     "title": "[ADM] 高危IP名单(h2)生产逻辑梳理",
+    "parent_issue_id": null
+  },
+  "ADM-315": {
+    "id": "f5b24062-f648-4e28-a503-3e8ceef81fc2",
+    "status": "todo",
+    "assignee_id": "d5ca704c-b135-4cd5-ae87-00efde41c7f7",
+    "assignee_type": "member",
+    "updated_at": "2026-12-30T16:48:39+08:00",
+    "title": "[TVM] 大盘 osv 下 uuid_from 分布统计（20261201-20261230）",
     "parent_issue_id": null
   },
   "ADM-309": {
@@ -127,10 +145,10 @@
   },
   "ADM-299": {
     "id": "52835c36-fc7c-4bb6-9bff-3972c0cb4ed2",
-    "status": "in_progress",
+    "status": "done",
     "assignee_id": "7c4d536c-5ebc-43d8-95f5-63932ceaaef0",
     "assignee_type": "member",
-    "updated_at": "2026-12-25T10:04:31+08:00",
+    "updated_at": "2026-12-30T10:30:16+08:00",
     "title": "[ADM] otv_multi类升级研究(v7)_开发&跑数",
     "parent_issue_id": "745c4d71-bf68-41bc-b06c-359c05cc7c8a"
   },
