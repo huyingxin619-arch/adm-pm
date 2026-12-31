@@ -217,10 +217,10 @@
   },
   "ADM-291": {
     "id": "8ec5b7d9-a30b-4c48-8cc7-32d14658ee11",
-    "status": "todo",
+    "status": "in_review",
     "assignee_id": "cc18d7a4-873f-4291-b215-2ba584387ff9",
     "assignee_type": "member",
-    "updated_at": "2026-12-03T16:03:25+08:00",
+    "updated_at": "2026-12-31T17:50:10+08:00",
     "title": "爱奇艺TVM快照12月提供第一版",
     "parent_issue_id": "a5235a06-87cf-4138-80a2-1dd876e65647"
   },
